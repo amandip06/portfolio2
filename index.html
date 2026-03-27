@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMANDIP SINGH | CS & AI Portfolio</title>
+  <meta name="description" content="Portfolio of Amandip Singh – B.Sc. CS & AI student at Central University of Andhra Pradesh" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- CUSTOM CURSOR                              -->
+  <!-- ══════════════════════════════════════════ -->
+  <div class="cursor-outer" id="cursorOuter"></div>
+  <div class="cursor-inner" id="cursorInner"></div>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- LOADING SCREEN                            -->
+  <!-- ══════════════════════════════════════════ -->
+  <div class="loader-wrap" id="loaderWrap">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="loader-bracket">[</span>
+        <span class="loader-name">AS</span>
+        <span class="loader-bracket">]</span>
+      </div>
+      <div class="loader-bar-track">
+        <div class="loader-bar-fill" id="loaderBar"></div>
+      </div>
+      <div class="loader-status" id="loaderStatus">INITIALIZING SYSTEM...</div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+    <div class="loader-grid"></div>
+    <div class="loader-scanline"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- NAVIGATION                                -->
+  <!-- ══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-bracket">&lt;</span>
+        <span class="nav-logo-text">AS</span>
+        <span class="nav-logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+        <li><a href="#education" class="nav-link" data-text="Education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-text="Projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-text="Achievements">Achievements</a></li>
+        <li><a href="#interests" class="nav-link" data-text="Interests">Interests</a></li>
+        <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- HERO SECTION                              -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-glow-orb orb1"></div>
+    <div class="hero-glow-orb orb2"></div>
+    <div class="hero-glow-orb orb3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        <span>Available for Opportunities</span>
+      </div>
+      <div class="hero-greeting reveal-up">Hello, I'm</div>
+      <h1 class="hero-name reveal-up">
+        <span id="heroName">AMANDIP SINGH</span>
+        <span class="hero-name-glow">AMANDIP SINGH</span>
+      </h1>
+      <div class="hero-title reveal-up">
+        <span class="title-prefix">&gt;&gt;</span>
+        <span id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-university reveal-up">
+        <span class="uni-icon">🎓</span>
+        Central University of Andhra Pradesh
+      </p>
+      <div class="hero-stats reveal-up" id="heroStats"></div>
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn btn-primary">
+          <span class="btn-text">View Projects</span>
+          <span class="btn-glow"></span>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span class="btn-text">Contact Me</span>
+        </a>
+        <a href="#" class="btn btn-outline" id="downloadCV">
+          <span class="btn-text">↓ Download CV</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="profile-ring-wrap">
+        <div class="profile-ring ring1"></div>
+        <div class="profile-ring ring2"></div>
+        <div class="profile-ring ring3"></div>
+        <div class="profile-img-wrap">
+          <img src="assets/profile-placeholder.png" alt="Amandip Singh" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+          <div class="profile-fallback">
+            <span>AS</span>
+          </div>
+        </div>
+        <div class="profile-orbit">
+          <div class="orbit-dot dot1"></div>
+          <div class="orbit-dot dot2"></div>
+          <div class="orbit-dot dot3"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- ABOUT SECTION                             -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-intro" id="aboutText">Loading...</p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Name</span>
+              <span class="detail-val" id="detailName">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Course</span>
+              <span class="detail-val" id="detailCourse">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">University</span>
+              <span class="detail-val" id="detailUniversity">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Email</span>
+              <span class="detail-val" id="detailEmail">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-val" id="detailLocation">—</span>
+            </div>
+          </div>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary"><span class="btn-text">Get In Touch</span><span class="btn-glow"></span></a>
+            <a href="#projects" class="btn btn-outline"><span class="btn-text">See My Work</span></a>
+          </div>
+        </div>
+        <div class="about-visual reveal-right">
+          <div class="about-card-wrap">
+            <div class="about-glass-card">
+              <div class="glass-card-header">
+                <div class="card-dots"><span></span><span></span><span></span></div>
+                <span class="card-title">amandip@portfolio:~$</span>
+              </div>
+              <div class="terminal-body">
+                <div class="t-line"><span class="t-key">const</span> <span class="t-var">developer</span> = {</div>
+                <div class="t-line t-indent"><span class="t-key">name</span>: <span class="t-str">"Amandip Singh"</span>,</div>
+                <div class="t-line t-indent"><span class="t-key">role</span>: <span class="t-str">"CS & AI Student"</span>,</div>
+                <div class="t-line t-indent"><span class="t-key">passion</span>: [<span class="t-str">"AI"</span>, <span class="t-str">"Web"</span>, <span class="t-str">"Innovation"</span>],</div>
+                <div class="t-line t-indent"><span class="t-key">learning</span>: <span class="t-bool">true</span>,</div>
+                <div class="t-line t-indent"><span class="t-key">available</span>: <span class="t-bool">true</span></div>
+                <div class="t-line">};</div>
+                <div class="t-line t-blank"></div>
+                <div class="t-line"><span class="t-fn">console</span>.<span class="t-method">log</span>(<span class="t-str">"Building the future..."</span>);</div>
+                <div class="t-line t-output">▶ Building the future...<span class="cursor-blink">█</span></div>
+              </div>
+            </div>
+            <div class="floating-badge badge-html">HTML5</div>
+            <div class="floating-badge badge-py">Python</div>
+            <div class="floating-badge badge-ai">AI/ML</div>
+            <div class="floating-badge badge-js">JS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- EDUCATION SECTION                         -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="education" class="section education-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title">My <span class="accent">Education</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="education-timeline" id="educationTimeline">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- SKILLS SECTION                            -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-categories reveal-up" id="skillsCategories"></div>
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- PROJECTS SECTION                          -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+        <div class="section-line"></div>
+        <p class="section-sub">A selection of things I've built</p>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- ACHIEVEMENTS SECTION                      -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="achievements" class="section achievements-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 05</span>
+        <h2 class="section-title">Achievements & <span class="accent">Certifications</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid" id="achievementsGrid">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- INTERESTS SECTION                         -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="interests" class="section interests-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 06</span>
+        <h2 class="section-title">Services & <span class="accent">Interests</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="interests-grid" id="interestsGrid">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- CONTACT SECTION                           -->
+  <!-- ══════════════════════════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="section-container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 07</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <div class="section-line"></div>
+        <p class="section-sub">Have an idea? Let's build something together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-info-card">
+            <h3 class="contact-info-title">Contact Info</h3>
+            <div class="contact-item" id="contactEmail">
+              <span class="contact-icon">📧</span>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-val">—</span>
+              </div>
+            </div>
+            <div class="contact-item" id="contactPhone">
+              <span class="contact-icon">📱</span>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-val">—</span>
+              </div>
+            </div>
+            <div class="contact-item" id="contactLocation">
+              <span class="contact-icon">📍</span>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-val">—</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links" id="socialLinks">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="formName" class="form-input" placeholder=" " required />
+              <label for="formName" class="form-label">Your Name</label>
+              <span class="form-focus-line"></span>
+              <span class="form-error" id="errName"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" class="form-input" placeholder=" " required />
+              <label for="formEmail" class="form-label">Your Email</label>
+              <span class="form-focus-line"></span>
+              <span class="form-error" id="errEmail"></span>
+            </div>
+            <div class="form-group">
+              <input type="text" id="formSubject" class="form-input" placeholder=" " required />
+              <label for="formSubject" class="form-label">Subject</label>
+              <span class="form-focus-line"></span>
+              <span class="form-error" id="errSubject"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" class="form-input form-textarea" placeholder=" " required></textarea>
+              <label for="formMessage" class="form-label">Message</label>
+              <span class="form-focus-line"></span>
+              <span class="form-error" id="errMessage"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-text">Send Message ✦</span>
+              <span class="btn-glow"></span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✅ Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ -->
+  <!-- FOOTER                                    -->
+  <!-- ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span class="nav-logo-bracket">&lt;</span>
+          <span class="nav-logo-text">AS</span>
+          <span class="nav-logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-tagline">Crafting Intelligence, One Line at a Time.</p>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 <span class="accent">AMANDIP SINGH</span>. All rights reserved.</p>
+        <p class="footer-made">Built with <span class="accent">❤</span> & lots of ☕</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

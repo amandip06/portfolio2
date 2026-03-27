@@ -1,0 +1,95 @@
+{
+  "name": "AMANDIP SINGH",
+  "title": "B.Sc. (Hons) CS & AI Student",
+  "subtitle": "Crafting Intelligence, One Line at a Time",
+  "university": "Central University of Andhra Pradesh",
+  "email": "amandip@example.com",
+  "phone": "+91 98765 43210",
+  "location": "Andhra Pradesh, India",
+  "about": "I'm Amandip Singh — a passionate Computer Science & AI student driven by curiosity and a relentless desire to build things that matter. I thrive at the intersection of technology and creativity, exploring artificial intelligence, building modern web experiences, and solving complex problems with elegant code. My journey is defined by continuous learning, collaborative thinking, and the pursuit of innovation that shapes tomorrow.",
+  "education": [
+    {
+      "degree": "B.Sc. (Hons) Computer Science & Artificial Intelligence",
+      "institution": "Central University of Andhra Pradesh",
+      "year": "2023 – 2026",
+      "status": "Currently Pursuing",
+      "grade": "In Progress",
+      "description": "Specializing in core CS fundamentals, machine learning, data structures, algorithms, and modern AI paradigms."
+    },
+    {
+      "degree": "Higher Secondary Education (Class XII)",
+      "institution": "Senior Secondary School",
+      "year": "2021 – 2023",
+      "status": "Completed",
+      "grade": "Distinction",
+      "description": "Focused on Mathematics, Physics, and Computer Science with outstanding academic performance."
+    }
+  ],
+  "skills": [
+    { "name": "HTML5", "level": 90, "category": "Frontend" },
+    { "name": "CSS3", "level": 85, "category": "Frontend" },
+    { "name": "JavaScript", "level": 80, "category": "Frontend" },
+    { "name": "Python", "level": 78, "category": "Backend" },
+    { "name": "C / C++", "level": 72, "category": "Core" },
+    { "name": "AI / ML Basics", "level": 68, "category": "AI" },
+    { "name": "Problem Solving", "level": 88, "category": "Core" },
+    { "name": "Git / GitHub", "level": 75, "category": "Tools" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "AI Study Assistant",
+      "description": "An intelligent study companion powered by AI that helps students organize notes, generate quizzes, and summarize complex topics with natural language understanding.",
+      "image": "assets/project1-placeholder.jpg",
+      "tech": ["Python", "AI/ML", "Flask", "HTML/CSS"],
+      "demo": "#",
+      "github": "#",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Smart Portfolio Website",
+      "description": "A futuristic, responsive personal portfolio featuring glassmorphism UI, dynamic JSON data rendering, custom cursor effects, and advanced CSS animations.",
+      "image": "assets/project2-placeholder.jpg",
+      "tech": ["HTML5", "CSS3", "JavaScript", "JSON"],
+      "demo": "#",
+      "github": "#",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Student Task Manager",
+      "description": "A productivity application designed for students to manage assignments, deadlines, and study schedules with a clean drag-and-drop interface and local persistence.",
+      "image": "assets/project3-placeholder.jpg",
+      "tech": ["JavaScript", "CSS3", "HTML5", "LocalStorage"],
+      "demo": "#",
+      "github": "#",
+      "featured": true
+    }
+  ],
+  "achievements": [
+    { "icon": "🏆", "title": "Hackathon Participant", "desc": "Participated in inter-university coding competitions", "year": "2024" },
+    { "icon": "📜", "title": "Python Certification", "desc": "Completed certified Python programming course", "year": "2024" },
+    { "icon": "🌐", "title": "Web Dev Bootcamp", "desc": "Completed intensive full-stack web development training", "year": "2023" },
+    { "icon": "🤖", "title": "AI Foundations", "desc": "Certified in AI & Machine Learning fundamentals", "year": "2024" }
+  ],
+  "interests": [
+    { "icon": "💻", "title": "Web Development", "desc": "Building responsive, modern, and interactive web experiences" },
+    { "icon": "🧠", "title": "Artificial Intelligence", "desc": "Exploring ML models, neural networks, and intelligent systems" },
+    { "icon": "🎨", "title": "UI/UX Design", "desc": "Crafting beautiful, user-centric digital interfaces" },
+    { "icon": "🔧", "title": "Problem Solving", "desc": "Breaking down complex problems with creative algorithmic thinking" },
+    { "icon": "🚀", "title": "Tech Innovation", "desc": "Staying ahead with emerging technologies and futuristic ideas" }
+  ],
+  "socials": {
+    "github": "https://github.com/amandipsingh",
+    "linkedin": "https://linkedin.com/in/amandipsingh",
+    "twitter": "https://twitter.com/amandipsingh",
+    "instagram": "https://instagram.com/amandipsingh"
+  },
+  "stats": [
+    { "value": "3+", "label": "Projects Built" },
+    { "value": "8+", "label": "Skills Learned" },
+    { "value": "4+", "label": "Certifications" },
+    { "value": "2026", "label": "Graduating Year" }
+  ]
+}
